@@ -1,5 +1,3 @@
-[![progress-banner](https://backend.codecrafters.io/progress/sqlite/a4c73ed4-7aa4-44bd-9a0b-c117c8eeaaf7)](https://app.codecrafters.io/users/vedant-kokate?r=2qF)
-
 # SQLite reader in Python
 
 A program that reads SQLite database files directly, in about 300 lines of Python with no `sqlite3` module. It opens the `.db` file as raw bytes and follows SQLite's [file format](https://www.sqlite.org/fileformat.html): page headers, B-tree pages, variable-length integers and record headers. That is enough to answer simple `SELECT` queries. When the database has an index on the filtered column, it uses the index instead of reading the whole table.
@@ -72,3 +70,5 @@ Requires [uv](https://docs.astral.sh/uv/) and Python 3.14 or newer. `sample.db` 
 ```
 
 These are the same four rows `sqlite3` returns. The query takes about 50 ms on a 7 MB file because it goes through `idx_companies_country`. The rows come out in the order the index search reaches them, not sorted by rowid.
+
+[![progress-banner](https://backend.codecrafters.io/progress/sqlite/a4c73ed4-7aa4-44bd-9a0b-c117c8eeaaf7)](https://app.codecrafters.io/users/vedant-kokate?r=2qF)
